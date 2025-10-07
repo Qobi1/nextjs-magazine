@@ -1,0 +1,59 @@
+Modern Magazine Template - Overview and Advantages
+
+Description:
+A polished, responsive magazine/blog template focused on readability and editorial design. Built on Next.js App Router with TypeScript, Tailwind v4, and shadcn/ui.
+
+Key Features:
+- Articles listing with category filters and full-text search on title/excerpt
+- Dynamic article pages with related posts section
+- Categories pages with static params for SEO-friendly URLs
+- Responsive layout optimized for desktop and mobile
+- Dark mode via next-themes with a one-click theme toggle
+- Accessible UI built on Radix primitives
+- Route-level loading states for smoother navigation
+- Image optimization using next/image
+- Clean, modern typography using Geist font
+
+Pages and Routes:
+- /                      Home
+- /articles              Listing with filters and search (client component)
+- /articles/[id]         Dynamic article details
+- /categories            Categories index
+- /categories/[slug]     Category details
+- /about                 Static About page
+- /contact               Static Contact page
+
+Tech Stack:
+- Next.js 15 (App Router)
+- React 18, TypeScript
+- Tailwind CSS v4
+- shadcn/ui (Radix UI components)
+- next-themes for dark mode
+- Vercel Analytics (optional)
+
+Data Model:
+- Demo content is stored in lib/data.ts (articles and categories). Replace with a CMS or API later.
+
+Performance and SEO:
+- Static generation-friendly structure with generateStaticParams for dynamic routes
+- Optimized images with next/image
+- Metadata set in app/layout.tsx
+
+Developer Experience:
+- Typed components and data models
+- Utility-first styling with Tailwind v4
+- Composable UI primitives via shadcn/ui
+
+Customization Guide:
+- Content: edit lib/data.ts to add/update articles and categories
+- Branding: update components/header.tsx and components/footer.tsx
+- Theming: adjust Tailwind tokens and ThemeProvider in app/layout.tsx
+- UI: extend components/ui/* or add new patterns
+
+Deployment:
+- Vercel: import the repo and deploy (zero-config for Next.js)
+- Node server: build with `pnpm build` (or npm/yarn), run with `pnpm start`
+
+Requirements:
+- Node 18.18+ or 20+
+- A package manager (pnpm, npm, or yarn)
